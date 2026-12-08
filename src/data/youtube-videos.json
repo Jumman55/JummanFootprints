@@ -1,5 +1,24 @@
 {
   "_about": "Filled automatically every hour from the YouTube channel. You can edit any entry (titles, Bangla text, tags: overnight, summit, hiking, city, film) or move it into adventures.ts. Add a video ID to 'hide' to keep it off the site.",
-  "hide": ["0ccwNpanP0k", "RxAU22eFtps"],
-  "videos": []
+  "hide": [
+    "0ccwNpanP0k",
+    "RxAU22eFtps"
+  ],
+  "videos": [
+    {
+      "slug": "why-we-feel-lonely",
+      "youtubeId": "kVSzDu1u-vA",
+      "date": "2026-12-08",
+      "title": {
+        "en": "চারপাশে এত মানুষ, তবু একা লাগে কেন? · Why We Feel Lonely",
+        "bn": "চারপাশে এত মানুষ, তবু একা লাগে কেন? · Why We Feel Lonely"
+      },
+      "summary": {
+        "en": "রাত এগারোটা আটান্ন। ফোনে ষাটটা মেসেজ, কিন্তু একটাও ফোন আসেনি। চারপাশে এত মানুষ, তবু একা লাগে কেন? আর এই অনুভূতিটা নিজে থেকে সারে না কেন?",
+        "bn": "রাত এগারোটা আটান্ন। ফোনে ষাটটা মেসেজ, কিন্তু একটাও ফোন আসেনি। চারপাশে এত মানুষ, তবু একা লাগে কেন? আর এই অনুভূতিটা নিজে থেকে সারে না কেন?"
+      },
+      "tags": [],
+      "auto": true
+    }
+  ]
 }
