@@ -6,6 +6,21 @@
   ],
   "videos": [
     {
+      "slug": "sleep-paralysis-bangla",
+      "youtubeId": "ddiSKhkbAe4",
+      "date": "2026-12-13",
+      "title": {
+        "en": "রাত ৩টায় বোবায় ধরে কেন? · Sleep Paralysis in Bangla",
+        "bn": "রাত ৩টায় বোবায় ধরে কেন? · Sleep Paralysis in Bangla"
+      },
+      "summary": {
+        "en": "রাত তিনটা সাত। চোখ খোলা, ফ্যানের শব্দ শোনা যাচ্ছে, কিন্তু একটা আঙুলও নড়ছে না। বুকে ভারী কিছু। আর ঘরের কোণে… ওটা কী?",
+        "bn": "রাত তিনটা সাত। চোখ খোলা, ফ্যানের শব্দ শোনা যাচ্ছে, কিন্তু একটা আঙুলও নড়ছে না। বুকে ভারী কিছু। আর ঘরের কোণে… ওটা কী?"
+      },
+      "tags": [],
+      "auto": true
+    },
+    {
       "slug": "why-we-feel-lonely",
       "youtubeId": "kVSzDu1u-vA",
       "date": "2026-12-08",
